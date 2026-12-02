@@ -1,0 +1,16 @@
+{
+  "name": "Jogja Marathon 2027",
+  "short_name": "Jogja 2027",
+  "description": "Plan latihan 29 minggu menuju Mandiri Jogja Marathon 20 Juni 2027",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0f16",
+  "theme_color": "#0c0f16",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
